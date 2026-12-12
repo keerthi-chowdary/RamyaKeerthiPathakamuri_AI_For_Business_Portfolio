@@ -37,3 +37,13 @@ Project 4 Chapter 6: Decision Trees<br>
 Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
+
+Link to my Projects
+1.https://colab.research.google.com/github/ageron/handson-ml3/blob/main/ 
+2.https://colab.research.google.com/drive/18oeW7FBfkqMR06P3EOh0JycccxBYeLsh?usp=sharing
+3.https://colab.research.google.com/drive/1xGqEhoxEaaGeT-4lzXY4-A23qQzoxHWQ#scrollTo=KFuJdAaIqlta
+4.https://colab.research.google.com/drive/1-ZPvMdvB1-vqfCRYzjsK21noJ_oI65iL?usp=sharing
+5.https://colab.research.google.com/drive/1CFxKZ1Hthz82ewibivt7KHort626DWrj?usp=sharing
+6.https://colab.research.google.com/drive/1XmrQOYG2xzHqgqxbzlM3xmtEV3upfDKj?usp=sharing
+7.https://colab.research.google.com/drive/1iBIRUTJq5Slds7lpzJSIwl4CfBcIEGLC?usp=sharing
+
